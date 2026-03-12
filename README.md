@@ -90,7 +90,6 @@ python src/main.py
 
 ## Exemplo de saída no terminal
 
-```
 2026-03-12 15:03:10 - INFO - Total de clientes: 2000
 2026-03-12 15:03:11 - INFO - [1/2000] Processando: Ana Silva
 2026-03-12 15:03:13 - INFO - Cadastrado: Ana Silva
@@ -98,7 +97,33 @@ python src/main.py
 ...
 2026-03-12 15:04:24 - INFO - Tempo total para cadastrar 49 clientes: 72.50 segundos
 2026-03-12 15:04:24 - INFO - Concluido! Sucesso: 49 | Erros: 0
-```
+
+Concluído! Sucesso: 2000 | Erros: 0
+
+2026-03-1219:35:31,875 - INFO - Tempo total para cadastrar 2000 clientes: 5098.94 segundos
+
+Teste completo executado com 2000 registros.
+
+Resultado:
+
+Sucesso: 2000
+Erros: 0
+Tempo total: 5098 segundos (~1h25)
+
+Tempo médio por cadastro: ~2.5 segundos
+
+Comparação entre preenchimento manual e automação:
+
+| Método | Tempo     |
+| ------ | --------- |
+| Humano | ~25 horas |
+| Bot    | ~1h25     |
+
+A automação executa aproximadamente
+
+**18x mais rápido**
+
+, eliminando erros humanos e permitindo execução contínua.
 
 ---
 
